@@ -1,1 +1,1 @@
-Welcome to the skeleton wiki!
+Welcome to the Biscuits Wiki!
